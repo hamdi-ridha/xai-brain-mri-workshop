@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Workshop outputs and local data (never commit datasets or model weights)
+outputs/
+figures/
+figures_workshop/
+demo_results.csv
+data/
+*.pt
+
+# OS / editors
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
