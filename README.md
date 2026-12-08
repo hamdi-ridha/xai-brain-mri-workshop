@@ -76,7 +76,7 @@ Numerical values depend on the run, so they are not hard-coded in the text. An *
 1. Upload `notebooks/xai-brain-mri-workshop.ipynb` to Kaggle (*Create > New Notebook > File > Import Notebook*).
 2. *Add Input*: attach
    - [Brain Tumor MRI Dataset](https://www.kaggle.com/datasets/masoudnickparvar/brain-tumor-mri-dataset) (Masoud Nickparvar), and
-   - the companion dataset **`xai-atelier-assets`** (model weights and metadata, see [below](#companion-dataset)).
+   - the companion dataset [**`xai-atelier-assets`**](https://www.kaggle.com/datasets/hamdiridha/xai-atelier-assets) (model weights and metadata, see [below](#companion-dataset)).
 3. *Settings > Accelerator*: **GPU T4**. Enable Internet if possible: the notebook installs `grad-cam`, `captum`, `lime`, `ttach` and `imagehash` at pinned versions, without touching `torch`.
 4. *Run All*. Expect roughly 10 minutes on a T4 GPU, installation included.
 
@@ -112,7 +112,7 @@ The dataset is **not** redistributed here. Download it from Kaggle; please refer
 
 ### Companion dataset
 
-The notebook expects the following files in the `xai-atelier-assets` dataset (found automatically under `/kaggle/input`, or via `XAI_ASSETS_DIR`):
+The notebook expects the following files in the [`xai-atelier-assets`](https://www.kaggle.com/datasets/hamdiridha/xai-atelier-assets) dataset on Kaggle (found automatically under `/kaggle/input`, or via `XAI_ASSETS_DIR`):
 
 | File | Required | Content |
 | --- | --- | --- |
